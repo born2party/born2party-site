@@ -1,3 +1,27 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}/* festas que vendemos: colunas por tipo */
+#wall{display:block!important;mask-image:none!important;-webkit-mask-image:none!important;overflow:visible!important}
+.wcols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,3vw,40px);align-items:start}
+.wcol h3{margin:0 0 12px;padding-bottom:10px;border-bottom:1px solid rgba(185,163,245,.35);font-family:var(--f-display);font-weight:900;text-transform:uppercase;font-size:clamp(1.5rem,2.4vw,2.1rem);line-height:1;color:var(--accent-soft,#B9A3F5);display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.wcol h3 small{font-size:.5em;font-weight:700;color:rgba(245,244,248,.4)}
+.wcol ul{list-style:none;margin:0;padding:0}
+.wcol li{font-family:var(--f-display);font-weight:600;font-size:1.12rem;letter-spacing:.01em;line-height:1.25;padding:6px 0;color:rgba(245,244,248,.78);border-bottom:1px solid rgba(245,244,248,.06)}
+@media (max-width:900px){.wcols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* SP antes da virada */
+.spn{border-radius:24px;padding:clamp(20px,3.4vw,40px);background:#121016;border:1px solid rgba(245,244,248,.09);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr);gap:clamp(16px,3vw,44px);align-items:center}
+.spn h2{margin:0;font-family:var(--f-display);font-weight:900;text-transform:uppercase;font-size:clamp(1.8rem,3.6vw,3rem);line-height:.95;color:#fff}
+.spn-h p{margin:10px 0 0;color:rgba(245,244,248,.62);font-size:.98rem}
+.spn ul{list-style:none;margin:0;padding:0}
+.spn li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px 18px;align-items:center;padding:14px 0;border-bottom:1px solid rgba(245,244,248,.09)}
+.spn li:first-child{border-top:1px solid rgba(245,244,248,.09)}
+.spn .d{font-family:var(--f-display);font-weight:800;font-size:1.5rem;line-height:1;color:var(--accent-soft,#B9A3F5);text-transform:uppercase;min-width:3.4em}
+.spn .d small{display:block;font-size:.55em;font-weight:700;color:rgba(245,244,248,.5)}
+.spn .n{font-family:var(--f-display);font-weight:800;font-size:1.45rem;line-height:1.05;text-transform:uppercase;color:#fff}
+.spn .n a{display:block;margin-top:4px;font-family:inherit;font-size:.58em;font-weight:700;letter-spacing:.02em;color:rgba(245,244,248,.55);text-decoration:underline;text-underline-offset:3px}
+.spn .n a:hover{color:#fff}
+.spn .b{border-radius:999px;padding:11px 18px;background:var(--b2p);color:#fff;font-weight:700;font-size:.92rem;text-decoration:none;white-space:nowrap}
+.spn .b:hover{background:#fff;color:#0a090c}
+@media (max-width:760px){.spn{grid-template-columns:1fr}.spn li{grid-template-columns:auto minmax(0,1fr)}.spn .b{grid-column:1/-1;text-align:center}}
+</style></head><body>
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!doctype html>
 <html lang="pt-BR">
@@ -1826,6 +1850,13 @@ body{transition:background-color .2s linear}
   </section>
 
 
+  <section class="tz wrap" id="spAgora" aria-labelledby="spH" hidden>
+    <div class="spn">
+      <div class="spn-h"><h2 id="spH"></h2><p id="spP"></p></div>
+      <ul id="spList"></ul>
+    </div>
+  </section>
+
   <section class="tz wrap" id="revTeaser" aria-labelledby="rtH">
     <div class="tz-card tz-rev sg-panel">
       <div class="tz-top">
@@ -2271,6 +2302,8 @@ const FESTAS=[
  {nome:"Astral",local:"São Paulo",dest:"sp",tipo:["agenda"],data:"2026-12-05",cupom:"B2P",cena:"sc-night",site:ING+"dae1d352-3168-4058-9f4b-63d6e9de98f8/tickets?passkey=B2P"},
  {nome:"Saidera",local:L("São Paulo · compra pelo WhatsApp","São Paulo · buy via WhatsApp"),dest:"sp",tipo:["agenda"],data:"2026-12-12",cupom:"",linkB2P:true,cena:"sc-night",site:"https://wa.link/x1j1sv",siteLbl:L("Comprar pelo WhatsApp","Buy via WhatsApp")},
  {nome:"Oboé São Paulo",local:"São Paulo",dest:"sp",tipo:["agenda"],data:"2026-12-12",cupom:"",linkB2P:true,cena:"sc-night",site:"https://gandaya.dance/events/oboe-sao-paulo-6cfb?link=b2p"},
+ {nome:"Madame",local:"São Paulo",dest:"sp",tipo:["agenda"],data:"2026-12-19",cupom:"",linkB2P:true,cena:"sc-night",site:"https://gandaya.dance/events/madame-1912-f572?link=b2p",extra:{lbl:"Condições para aniversariantes",en:"Birthday deals",url:"https://wa.link/owdaw1"}},
+ {nome:"Em Trenós · Edição de Natal",local:"São Paulo",dest:"sp",tipo:["agenda"],data:"2026-12-24",cupom:"",linkB2P:true,cena:"sc-night",site:"https://gandaya.dance/events/em-trenos-2ba0?link=B2P",extra:{lbl:"Condições para aniversariantes",en:"Birthday deals",url:"https://wa.link/lm2fm5"}},
  {nome:"Like Olds",local:"São Paulo",dest:"sp",tipo:["agenda"],data:"2026-12-12",cupom:"B2P",cena:"sc-night",site:ING+"ce1789c5-5366-43d3-942a-929d6bd8b503/tickets?coupon=B2P"},
  {nome:"Carnaval na Cidade",local:"São Paulo · 07, 08 e 13 de fevereiro",dest:"sp",tipo:["carnaval"],data:"2027-02-07",fim:"13.02",cupom:"B2P",cena:"sc-carnaval",site:ING+"09e8c185-283e-4e3b-977b-3304fc12063b/tickets?passkey=B2P",grupo:W+"HzYf3GghSaXIs8tXWknvS3?mode=gi_t"},
  {nome:"Balbvrdia RJ",local:"Rio de Janeiro · Dark Nights",dest:"rio",tipo:["agenda"],data:"2026-10-31",cupom:"B2P",cena:"sc-night",site:"https://www.sympla.com.br/evento/balbvrdia-apresenta-dark-nights/3598743?d=B2P"},
@@ -2483,7 +2516,7 @@ const PARCEIROS=[
  {nome:"Camarote Alma",tipo:"Carnario"},{nome:"Camarote N1",tipo:"Carnario"},{nome:"Mequetrefe",tipo:"São Paulo"},{nome:"Astral",tipo:"São Paulo"},
  {nome:"Toma Uma",tipo:"São Paulo"},{nome:"4x4",tipo:"São Paulo"},{nome:"PagoRun",tipo:"São Paulo"},{nome:"Pode Chegar",tipo:"São Paulo"},
  {nome:"Bota Fora",tipo:"São Paulo"},{nome:"Boma",tipo:"Rio"},{nome:"Colosseo",tipo:"Rio"},{nome:"+5521",tipo:"Rio"},{nome:"Pagode do Chuvisco",tipo:"São Paulo"},
-{nome:"Samba do Mel",tipo:"São Paulo"},{nome:"Melhor Eu Ir",tipo:"São Paulo"},{nome:"Corcovado",tipo:"São Paulo"},{nome:"Retronejo",tipo:"São Paulo"},{nome:"Deu Samba",tipo:"São Paulo"},{nome:"Corona Surf Skate",tipo:"São Paulo"},{nome:"Embananada",tipo:"São Paulo"},{nome:"Hell All In",tipo:"São Paulo"},{nome:"Carnaval na Cidade",tipo:"Carnaval SP"},{nome:"Tequilada",tipo:"São Paulo"},{nome:"Control",tipo:"São Paulo"},{nome:"Astral",tipo:"São Paulo"},{nome:"Saidera",tipo:"São Paulo"},{nome:"Oboé São Paulo",tipo:"São Paulo"},{nome:"Like Olds",tipo:"São Paulo"},{nome:"Boma",tipo:"Carnario"},{nome:"Balbvrdia Carnario",tipo:"Carnario"},{nome:"Adoro Frozen",tipo:"Carnario"},{nome:"Funkbox com Dennis",tipo:"Carnario"},{nome:"Baile da Syon",tipo:"Carnario"},{nome:"Baile da +5521",tipo:"Carnario"},{nome:"Mandacaru",tipo:"Carnario"},{nome:"Mineirinha Carnival",tipo:"Carnaval BH"},{nome:"Funk Room",tipo:"Carnario"},{nome:"Esbórnia",tipo:"Carnario"},{nome:"Isso Não É Uma Festa",tipo:"Carnario"},{nome:"Delirium",tipo:"São Paulo"}
+{nome:"Samba do Mel",tipo:"São Paulo"},{nome:"Madame",tipo:"São Paulo"},{nome:"Em Trenós",tipo:"São Paulo"},{nome:"Melhor Eu Ir",tipo:"São Paulo"},{nome:"Corcovado",tipo:"São Paulo"},{nome:"Retronejo",tipo:"São Paulo"},{nome:"Deu Samba",tipo:"São Paulo"},{nome:"Corona Surf Skate",tipo:"São Paulo"},{nome:"Embananada",tipo:"São Paulo"},{nome:"Hell All In",tipo:"São Paulo"},{nome:"Carnaval na Cidade",tipo:"Carnaval SP"},{nome:"Tequilada",tipo:"São Paulo"},{nome:"Control",tipo:"São Paulo"},{nome:"Astral",tipo:"São Paulo"},{nome:"Saidera",tipo:"São Paulo"},{nome:"Oboé São Paulo",tipo:"São Paulo"},{nome:"Like Olds",tipo:"São Paulo"},{nome:"Boma",tipo:"Carnario"},{nome:"Balbvrdia Carnario",tipo:"Carnario"},{nome:"Adoro Frozen",tipo:"Carnario"},{nome:"Funkbox com Dennis",tipo:"Carnario"},{nome:"Baile da Syon",tipo:"Carnario"},{nome:"Baile da +5521",tipo:"Carnario"},{nome:"Mandacaru",tipo:"Carnario"},{nome:"Mineirinha Carnival",tipo:"Carnaval BH"},{nome:"Funk Room",tipo:"Carnario"},{nome:"Esbórnia",tipo:"Carnario"},{nome:"Isso Não É Uma Festa",tipo:"Carnario"},{nome:"Delirium",tipo:"São Paulo"}
 ];
 /* ============================== */
 
@@ -2981,7 +3014,7 @@ $("#vids").innerHTML=VIDEOS.map(v=>v.tiktok?`<figure class="vid-tt"><div class="
 (function(){const t=p=>`<div class="ptile">${p.logo?`<img src="${p.logo}" alt="${p.nome}">`:`<div><span>${p.nome}</span><small>${p.tipo}</small></div>`}</div>`;
  const meio=Math.ceil(PARCEIROS.length/2),a=PARCEIROS.slice(0,meio),b=PARCEIROS.slice(meio);
  const row=(xs,cls)=>`<div class="wrow ${cls}">${xs.map(t).join("")}${xs.map(t).join("").replace(/class="ptile"/g,'class="ptile" aria-hidden="true"')}</div>`;
- $("#wall").innerHTML=`<p class="wtxt">${PARCEIROS.map(p=>`<span>${p.nome}</span>`).join(' <i aria-hidden="true">/</i> ')}</p>`;})();
+ {const G=[["Réveillon",L("Réveillon","New Year's"),p=>p.tipo==="Réveillon"],["Carnaval",L("Carnaval","Carnival"),p=>/^Carn/.test(p.tipo)],["SP","São Paulo",p=>p.tipo==="São Paulo"],["Mais",L("Mais festas","More parties"),p=>!/^(Réveillon|Carn|São Paulo$)/.test(p.tipo)]];const vis=new Set();$("#wall").innerHTML=`<div class="wcols">${G.map(([k,t,fn])=>{const xs=PARCEIROS.filter(fn).map(p=>p.nome).filter(n=>!vis.has(n)&&vis.add(n));return xs.length?`<div class="wcol"><h3>${t}<small>${xs.length}</small></h3><ul>${xs.map(n=>`<li>${n}</li>`).join("")}</ul></div>`:""}).join("")}</div>`;}})();
 
 /* timecode dos reels */
 const tcs=[...document.querySelectorAll(".tc")].map(el=>{const[h,m,s]=el.textContent.split(":").map(Number);return{el,t:h*3600+m*60+s}});
@@ -3346,7 +3379,7 @@ contagem();setInterval(contagem,30000);
 
 /* ===== páginas (tudo num link só) ===== */
 (function(){
- const PG={inicio:["inicio","como-funciona","perto","festas","revTeaser","carnTeaser","content"],guias:["guias"],calendario:["calendario"],perto:["perto"],gringos:["gringos"],agenda:["festas"],reveillon:["temporada"],carnaval:["carnaval"],universitarias:["universitarias"],festivais:["festivais"],wellness:["wellness"],role:["role"],grupos:["galera"],ajuda:["atendimento","duvidas","comentarios"],parceiros:["parceiros"]};
+ const PG={inicio:["inicio","spAgora","como-funciona","perto","festas","revTeaser","carnTeaser","content"],guias:["guias"],calendario:["calendario"],perto:["perto"],gringos:["gringos"],agenda:["festas"],reveillon:["temporada"],carnaval:["carnaval"],universitarias:["universitarias"],festivais:["festivais"],wellness:["wellness"],role:["role"],grupos:["galera"],ajuda:["atendimento","duvidas","comentarios"],parceiros:["parceiros"]};
  const secs=[...document.querySelectorAll("main>section")];
  const pageOf=h=>{
   if(!h||h==="pt"||h==="en"||h==="main")return["inicio",null];
@@ -3458,7 +3491,7 @@ addEventListener("hashchange",()=>{const m=(location.hash||"").match(/^#carnaval
 /* ===== cor e movimento conforme desce ===== */
 (function(){
  const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
- const COR={"inicio":[10,9,12],"como-funciona":[15,14,17],"festas":[18,17,22],"revTeaser":[46,34,20],"carnTeaser":[34,10,62],"content":[22,30,34],"fale":[16,14,18]};
+ const COR={"inicio":[10,9,12],"spAgora":[16,14,20],"como-funciona":[15,14,17],"festas":[18,17,22],"revTeaser":[46,34,20],"carnTeaser":[34,10,62],"content":[22,30,34],"fale":[16,14,18]};
  const DEF=[9,8,12];
  const scr=[...document.querySelectorAll(".tz-card")];
  scr.forEach(el=>el.classList.add("scrub"));
@@ -3698,6 +3731,23 @@ addEventListener("hashchange",()=>{const m=(location.hash||"").match(/^#carnaval
   if(en)en.addEventListener("click",()=>{try{localStorage.setItem("b2p-lang","en");sessionStorage.setItem("b2p-pg","gringos")}catch(e){}location.hash="en";location.reload()});
  }
 })();
+</script>
+<script>
+/* SP: próximas festas em São Paulo (some sozinho quando não tem) */
+(function(){try{
+ const el=document.getElementById("spAgora");if(!el)return;
+ const lim=new Date(HOJE);lim.setDate(lim.getDate()+30);
+ const xs=ATIVAS.filter(f=>f.dest==="sp"&&f.tipo.includes("agenda")&&f.data).map(f=>({f,d:new Date(f.data+"T12:00:00")})).filter(x=>x.d>=HOJE&&x.d<=lim).sort((a,b)=>a.d-b.d).slice(0,4);
+ if(!xs.length)return;
+ const sem=L(["dom","seg","ter","qua","qui","sex","sáb"],["sun","mon","tue","wed","thu","fri","sat"]);
+ const p2=n=>String(n).padStart(2,"0");
+ const anoTodo=xs.every(x=>x.d.getFullYear()===HOJE.getFullYear());
+ document.getElementById("spH").textContent=anoTodo?L("Antes da virada, SP ainda tem festa","Before New Year's, São Paulo still parties"):L("Próximas em São Paulo","Coming up in São Paulo");
+ document.getElementById("spP").textContent=L("As próximas festas em São Paulo, com desconto B2P.","The next parties in São Paulo, with the B2P discount.");
+ const ext='target="_blank" rel="noopener"';
+ document.getElementById("spList").innerHTML=xs.map(({f,d})=>`<li><span class="d"><small>${sem[d.getDay()]}</small>${p2(d.getDate())}.${p2(d.getMonth()+1)}</span><span class="n">${f.nome}${f.extra?`<a href="${f.extra.url}" ${ext}>${L(f.extra.lbl,f.extra.en||f.extra.lbl)}</a>`:""}</span><a class="b" href="${f.site}" ${ext}>${f.cupom?L("Comprar com cupom B2P","Buy with code B2P"):L("Comprar com desconto","Buy with discount")}</a></li>`).join("");
+ el.hidden=false;
+}catch(e){}})();
 </script>
 
 </body></html>
